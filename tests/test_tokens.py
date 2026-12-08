@@ -2,7 +2,7 @@ from app.observability.tokens import TokenUsage
 
 
 def test_token_usage_accumulates():
-    t = TokenUsage(model="gpt-6-luna")
+    t = TokenUsage(model="gpt-5-nano")
     t.add(100, 50)
     t.add(200, 25)
     assert t.input_tokens == 300
@@ -11,10 +11,10 @@ def test_token_usage_accumulates():
 
 
 def test_token_usage_as_dict():
-    t = TokenUsage(model="gpt-6-luna")
+    t = TokenUsage(model="gpt-5-nano")
     t.add(10, 5)
     assert t.as_dict() == {
-        "model": "gpt-6-luna",
+        "model": "gpt-5-nano",
         "input_tokens": 10,
         "output_tokens": 5,
         "total_tokens": 15,

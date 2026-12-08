@@ -3,7 +3,7 @@
 ## 1. Overview
 A single-turn RAG + LLM-observability platform, exposed over HTTP. A user asks a compliance
 question; the system retrieves the most relevant chunks from an embedded vector store, generates a
-grounded answer with citations via `gpt-6-luna`, and reports token usage + latency on every request.
+grounded answer with citations via `gpt-5-nano`, and reports token usage + latency on every request.
 
 ## 2. Goals / Non-goals
 **Goals**
@@ -26,7 +26,7 @@ flowchart LR
     RET --> EMB["OpenAI embeddings"]
     RET --> STORE[("Chroma — in-memory")]
     RET --> RANK["cosine similarity + re-rank"]
-    GEN --> LLM["OpenAI gpt-6-luna"]
+    GEN --> LLM["OpenAI gpt-5-nano"]
     OBS["structlog · tokens · backoff"] -.-> AG
     CORPUS["seed/corpus/*.md"] -->|"startup ingest"| INGEST["seed/ingest.py"]
     INGEST --> STORE
