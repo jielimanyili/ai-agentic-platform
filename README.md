@@ -2,7 +2,7 @@
 
 RAG + LLM observability over state-compliance knowledge.
 
-**Stack:** FastAPI · LangGraph · Chroma (embedded) · OpenAI (`gpt-4o-mini` + `text-embedding-3-small`) · structlog · tenacity.
+**Stack:** FastAPI · LangGraph · Chroma (embedded) · OpenAI (`gpt-6-luna` + `text-embedding-3-small`) · structlog · tenacity.
 
 ## Architecture
 

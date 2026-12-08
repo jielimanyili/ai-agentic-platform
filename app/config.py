@@ -12,7 +12,7 @@ class Settings(BaseSettings):
 
     openai_api_key: str = ""
     embedding_model: str = "text-embedding-3-small"
-    llm_model: str = "gpt-4o-mini"
+    llm_model: str = "gpt-6-luna"
     top_k: int = 4
     chroma_persist_dir: str = ""
 

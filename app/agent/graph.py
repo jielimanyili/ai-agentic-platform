@@ -42,7 +42,6 @@ def _generate(question: str, context: str) -> tuple[str, dict]:
     client = get_client()
     resp = client.chat.completions.create(
         model=settings.llm_model,
-        temperature=0,
         messages=[
             {"role": "system", "content": _SYSTEM_PROMPT},
             {"role": "user", "content": f"Question: {question}\n\nSources:\n{context}"},
