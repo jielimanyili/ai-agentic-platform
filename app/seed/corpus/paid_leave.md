@@ -1,30 +1,36 @@
 # State Paid Family and Medical Leave
 
-> Seed content — refine with exact figures from TriNet domain knowledge before demoing.
+> Source: National Conference of State Legislatures (NCSL) — "Paid Family Leave Resources" (updated 2020-07-21; retrieved 2026-12-08).
+> Seed content for demo purposes — not legal advice.
 
-Paid family and medical leave (PFML) is a **state-by-state** benefit program. A growing number of
-states require employers to participate in a state-run paid-leave program funded by payroll
-contributions, while others leave leave entirely to federal law (FMLA, which is unpaid) and employer
-policy.
+## Overview
 
-## State programs (verify current list)
+As of 2020, eight states and Washington D.C. had approved legislation creating paid family and medical leave insurance programs:
 
-Several states operate mandatory PFML programs, generally funded by employee and/or employer payroll
-contributions:
+| State | Passed |
+|---|---|
+| California | 2002 |
+| New Jersey | 2009 |
+| Rhode Island | 2014 |
+| New York | 2016 |
+| Washington | 2017 |
+| Washington D.C. | 2017 |
+| Massachusetts | 2018 |
+| Connecticut | 2019 |
+| Oregon | 2019 |
 
-- **California** — State Disability Insurance (SDI) + Paid Family Leave (PFL).
-- **New York** — Paid Family Leave (PFL).
-- **Massachusetts, Washington, New Jersey, Rhode Island, Connecticut, Oregon, Colorado** — among
-  the states with enacted programs, with staggered effective dates.
+> Note: this source is dated 2020 — additional states have enacted paid-leave programs since then. Verify the current list before relying on it.
 
-## Program features (vary by state)
+## Covered reasons for leave
 
-- **Benefit amount** — typically a percentage of wages up to a weekly cap.
-- **Duration** — commonly 8–12 weeks, with variations by program and qualifying reason.
-- **Funding** — a payroll tax split between employer and employee, with rates that change annually.
+Across these programs, leave can generally be taken to:
 
-## Why this matters for RAG
+- care for a newborn or newly adopted child,
+- care for a seriously ill family member, or
+- address the worker's own serious health condition.
 
-An HR question — "does Colorado have paid family leave, and who funds it?" — must return the
-**Colorado** program details with a citation, not a generic description or a different state's rules.
-This is the same cited-retrieval pattern as breach notification and minimum wage.
+Several states also provide leave for military caregivers and for victims of domestic or sexual abuse.
+
+## Puerto Rico
+
+Puerto Rico passed a paid leave law in 2017 that is a mandate on employers to pay workers on maternity leave at their regular rate of pay. It did not create an insurance program or funding mechanism.

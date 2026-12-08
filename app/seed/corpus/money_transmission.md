@@ -1,31 +1,26 @@
 # State Money-Transmitter Licensing
 
-> Seed content — refine with exact figures from TriNet domain knowledge before demoing.
+> Note: general overview — the preferred authoritative sources (NCSL / CSBS) were not reachable this session; verify against NMLS and individual state statutes before relying on it.
+> Seed content for demo purposes — not legal advice.
 
-In the United States, **money transmission** is regulated primarily at the **state** level. A
-business that transmits money, issues stored value, or operates as a payment intermediary generally
-must obtain a **money-transmitter license in each state** where it operates (or qualify for an
-exemption).
+## Overview
 
-## What triggers a license
+Money transmission is regulated at the **state** level in the United States, not by a single federal license. Most states require a money-transmitter license to engage in the business of transmitting money or selling payment instruments.
 
-Money transmission generally includes:
+## Licensing
 
-- receiving funds from one party and transmitting them to another
-- selling or issuing payment instruments or stored value
-- holding customer funds for transmission
+- Licensing is coordinated through the **NMLS** (Nationwide Multistate Licensing System), which provides a single portal for applying across states.
+- Each state sets its own substantive requirements — NMLS streamlines the *application process*, but approval remains state-by-state.
 
-## State-by-state variation
+## Typical requirements
 
-- Most states base their law on a model act but differ on **exemptions, bonding, and net-worth
-  requirements**.
-- Some states require a **surety bond** sized to the volume of transmission.
-- Several states participate in a **multi-state licensing system** (NMLS) that centralizes
-  applications, but each state still issues its **own** license.
+Common state requirements (which vary by state) include:
+
+- a **surety bond** (amount varies by state and activity),
+- a minimum **net worth** requirement,
+- background checks on owners and officers,
+- audited financial statements.
 
 ## Why this matters for RAG
 
-Financial institutions must answer state-specific licensing questions precisely: "does Company X
-need a license in Texas?" or "what is the bond requirement in Florida?" These answers are
-state-specific, regulatory, and require a **citation** to the state's rule — the exact use case for
-retrieval-augmented generation over a compliance corpus.
+Licensing questions are state-specific and exact — "what bond does Texas require?" must return the Texas answer with a citation, never a blended figure.
