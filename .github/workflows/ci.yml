@@ -14,8 +14,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: pip install -e ".[dev]"
+        run: pip install -e "./backend[dev]"
       - name: Lint
-        run: ruff check .
+        run: cd backend && ruff check .
       - name: Test
-        run: pytest -q
+        run: cd backend && pytest -q

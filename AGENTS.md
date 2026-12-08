@@ -7,10 +7,10 @@ An AI agentic platform: single-turn RAG + LLM observability over state-complianc
 Stack: Python 3.12, FastAPI, LangGraph, Chroma (in-memory), OpenAI, structlog, tenacity.
 
 ## Commands
-- install: `pip install -e ".[dev]"`
-- run: `uvicorn app.main:app --reload`
-- test: `pytest -q`
-- lint: `ruff check .`
+- install: `pip install -e "./backend[dev]"`
+- run: `cd backend && uvicorn app.main:app --reload`
+- test: `cd backend && pytest -q`
+- lint: `cd backend && ruff check .`
 
 ## Conventions
 - Python 3.12, type hints on all public signatures, `from __future__ import annotations`.
